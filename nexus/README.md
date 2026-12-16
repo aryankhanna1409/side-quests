@@ -6,7 +6,7 @@
 
 </div>
 
-> **Stop 4 of 5 · ACT.** Knowledge becomes action here: an agent investigates an incident, proposes a fix, and only acts inside a policy gate. Previous: [finintel](https://github.com/aryankhanna1409/finintel). Next: [dishdecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 4 of 5 · ACT.** Knowledge becomes action here: an agent investigates an incident, proposes a fix, and only acts inside a policy gate. Previous: [finintel](https://github.com/aryankhanna1409/side-quests/tree/main/finintel). Next: [dishdecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded). See [the whole loop](https://github.com/aryankhanna1409).
 
 A network-intelligence and autonomous DevSecOps platform for a simulated telecom network: FastAPI,
 PostgreSQL, Redis and a React dashboard. It audits every AI decision and agent action, and it:
