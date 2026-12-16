@@ -20,7 +20,7 @@ PostgreSQL, Redis and a React dashboard. It audits every AI decision and agent a
 > **nexus is v1 of A.T.H.E.N.A.** It has the core both share (C call-log library, KPI anomaly
 > detection, correlation, tool-driven RCA, policy-gated agent) and stays fully interpretable:
 > statistical detectors only, so every alert can be traced to a rule.
-> [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) is v2, adding learned detectors
+> [A.T.H.E.N.A.](https://github.com/aryankhanna1409/nexus) is v2, adding learned detectors
 > (Isolation Forest and GRU), human approval in Slack or Teams, a Jenkins CI/CD pipeline and a
 > measured evaluation against injected faults.
 
