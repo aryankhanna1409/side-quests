@@ -9,7 +9,7 @@
 
 </div>
 
-> **Stop 5 of 5 · SHIP.** The last stop is the one people touch: a small product built on the same idea of structured, checked AI output. Previous: [nexus](https://github.com/aryankhanna1409/side-quests/tree/main/nexus). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 5 of 5 · SHIP.** The last stop is the one people touch: a small product built on the same idea of structured, checked AI output. Previous: [A.T.H.E.N.A.](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
 
 <div align="center">
 
